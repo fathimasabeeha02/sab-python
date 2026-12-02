@@ -3,3 +3,6 @@ https://colab.research.google.com/drive/1m-YavLV5hvk1yUpuxRZq7sNQA1HSPmxZ?usp=sh
 #python assignment 2
 https://colab.research.google.com/drive/1k_-apJpcjaHEtzafwzFDXeRv__tRcTtB?usp=sharing
 https://docs.google.com/document/d/1O6k_ImaRlTVvugyOBhU-oFeUEfdwfzpW/edit?usp=sharing&ouid=107366759018998109955&rtpof=true&sd=true
+##python assignment 3
+https://colab.research.google.com/drive/1C_Bda0cOqJyyrdPocIfNYVGVw2kUZuxb?usp=sharing
+https://docs.google.com/document/d/16-mjEfLcZ6L9SF9c8gvLhE7_LTAHlNsU/edit?usp=sharing&ouid=107366759018998109955&rtpof=true&sd=true
