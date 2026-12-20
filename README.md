@@ -11,3 +11,6 @@ https://colab.research.google.com/drive/11wWGclHiy28l11P4iT2GqfcfeBBISii0?usp=sh
 
 python DA ASSIGNMENT 1
 https://colab.research.google.com/drive/1ZGH3YNKZJbUavPYZQpUTZygdPBHln1XP?usp=sharing
+
+python DA assignment 2
+https://colab.research.google.com/drive/1nEZzrdfLhDvwmoOJK5EqVx3B4vMeDDTa?usp=sharing
